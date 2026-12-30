@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>PDFMate - Simple PDF Tools</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/tailwind.css') }}">
+</head>
+
+<body class="bg-white text-black font-sans">
+
+    <!-- Navbar -->
+    <header class="border-b border-gray-200">
+        <nav class="max-w-7xl mx-auto px-6 py-5 flex items-center justify-between">
+
+            <a href="/" class="flex items-center gap-2">
+                
+                <span class="text-2xl font-bold tracking-tight">PDFMate</span>
+            </a>
+
+            <div class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="/" class="hover:text-gray-500">Home</a>
+                <a href="#tools" class="hover:text-gray-500">All Tools</a>
+                <a href="/merge" class="hover:text-gray-500">Merge PDF</a>
+                <a href="/split" class="hover:text-gray-500">Split PDF</a>
+            </div>
+
+            <a href="#tools"
+               class="bg-black text-white px-5 py-3 rounded-lg text-sm font-semibold hover:bg-gray-800 transition">
+                Get Started
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="max-w-7xl mx-auto px-6 py-28 text-center">
+
+            <p class="text-xs font-bold tracking-[3px] text-gray-500 mb-6">
+                SIMPLE PDF UTILITIES
+            </p>
+
+            <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight leading-tight">
+                Your PDFs.
+                <span class="block text-gray-400">Under control.</span>
+            </h1>
+
+            <p class="max-w-xl mx-auto mt-7 text-gray-500 text-lg leading-8">
+                Everything you need to manage your PDF files.
+                Merge multiple documents or split them into separate files.
+                Simple, fast and secure.
+            </p>
+
+            <a href="#tools"
+               class="inline-block mt-9 bg-black text-white px-8 py-4 rounded-lg font-semibold hover:bg-gray-800 transition">
+                Explore Tools
+            </a>
+
+        </section>
+
+
+        <!-- Tools Section -->
+        <section id="tools" class="bg-gray-50 py-24">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="flex items-end justify-between mb-12">
+
+                    <div>
+                        <p class="text-xs font-bold tracking-[3px] text-gray-500 mb-3">
+                            OUR TOOLS
+                        </p>
+
+                        <h2 class="text-3xl md:text-4xl font-bold">
+                            What do you need today?
+                        </h2>
+                    </div>
+
+                    <span class="text-sm text-gray-500 hidden sm:block">
+                        02 TOOLS
+                    </span>
+
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- Merge Card -->
+                    <a href="/merge"
+                       class="group bg-white border border-gray-200 rounded-xl p-9 hover:border-black transition">
+
+                        <div class="w-14 h-14 border border-gray-200 rounded-lg flex items-center justify-center mb-8">
+                            <img src="{{ url_for('static', filename='images/merge.png') }}"
+                     alt="PDFMate Logo"
+                     class="w-9 h-9 object-contain">
+
+                        </div>
+
+                        <h3 class="text-2xl font-bold mb-3">
+                            Merge PDF
+                        </h3>
+
+                        <p class="text-gray-500 leading-7 mb-8">
+                            Combine multiple PDF files into one organized document.
+                        </p>
+
+                        <span class="font-semibold text-sm group-hover:underline">
+                            Merge Files →
+                        </span>
+
+                    </a>
+
+
+                    <!-- Split Card -->
+                    <a href="/split"
+                       class="group bg-white border border-gray-200 rounded-xl p-9 hover:border-black transition">
+
+                        <div class="w-14 h-14 border border-gray-200 rounded-lg flex items-center justify-center mb-8">
+                            <img src="{{ url_for('static', filename='images/split.png') }}"
+                     alt="PDFMate Logo"
+                     class="w-9 h-9 object-contain">
+                        </div>
+
+                        <h3 class="text-2xl font-bold mb-3">
+                            Split PDF
+                        </h3>
+
+                        <p class="text-gray-500 leading-7 mb-8">
+                            Extract specific pages or divide a PDF into separate files.
+                        </p>
+
+                        <span class="font-semibold text-sm group-hover:underline">
+                            Split Files →
+                        </span>
+
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- About Section -->
+        <section class="max-w-7xl mx-auto px-6 py-24">
+
+            <div class="max-w-2xl mx-auto text-center">
+
+                <p class="text-xs font-bold tracking-[3px] text-gray-500 mb-4">
+                    WHY PDFMATE
+                </p>
+
+                <h2 class="text-3xl md:text-4xl font-bold mb-6">
+                    PDF management made simple.
+                </h2>
+
+                <p class="text-gray-500 leading-8">
+                    No complicated steps. No unnecessary features.
+                    Just simple tools that help you manage your PDF documents.
+                </p>
+
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-10 mt-16 text-center">
+
+                <div>
+                    <h3 class="font-bold text-lg mb-3">Simple</h3>
+                    <p class="text-gray-500 text-sm leading-7">
+                        Easy-to-use tools with a clean interface.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-lg mb-3">Fast</h3>
+                    <p class="text-gray-500 text-sm leading-7">
+                        Manage your PDF files without unnecessary steps.
+                    </p>
+                </div>
+
+                <div>
+                    <h3 class="font-bold text-lg mb-3">Convenient</h3>
+                    <p class="text-gray-500 text-sm leading-7">
+                        Merge and split documents in one place.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="border-t border-gray-200">
+
+        <div class="max-w-7xl mx-auto px-6 py-8 flex flex-col sm:flex-row justify-between items-center gap-4">
+
+            <span class="font-bold text-lg">PDFMate</span>
+
+            <p class="text-sm text-gray-500">
+                © 2026 PDFMate. All rights reserved.
+            </p>
+
+        </div>
+
+    </footer>
+
+</body>
+</html>

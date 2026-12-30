@@ -1,0 +1,20 @@
+
+{
+  "name": "pdfmate",
+  "version": "1.0.0",
+  "description": "PDFMate - Simple PDF Utilities",
+  "main": "index.js",
+  "scripts": {
+    "dev": "npx @tailwindcss/cli -i ./static/css/input.css -o ./static/css/tailwind.css --watch",
+    "build": "npx @tailwindcss/cli -i ./static/css/input.css -o ./static/css/tailwind.css"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {},
+  "dependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}
